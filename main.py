@@ -1,2 +1,1 @@
-# One-Line Ramen
-print('Rich tonkotsu broth, springy noodles, ajitama egg, chashu, nori, scallions - slurp loud, apologize never.')
+print("My ramen recipe is just boiling water, instant noodles, and the confidence of a Michelin chef.")
